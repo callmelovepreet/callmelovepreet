@@ -1,9 +1,9 @@
 {
   "user": "callmelovepreet",
-  "fetched_at": "2026-12-26T12:54:27+00:00",
-  "total": 370,
-  "active_days": 96,
-  "current_streak": 11,
+  "fetched_at": "2026-12-27T13:05:39+00:00",
+  "total": 374,
+  "active_days": 98,
+  "current_streak": 13,
   "longest_streak": 56,
   "best_day": {
     "date": "2026-10-22",
@@ -22,44 +22,9 @@
     "2026-09": 4,
     "2026-10": 256,
     "2026-11": 32,
-    "2026-12": 27
+    "2026-12": 31
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1877,8 +1842,13 @@
     },
     {
       "date": "2026-12-26",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 2,
+      "level": 1
     }
   ]
 }
