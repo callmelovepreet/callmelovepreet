@@ -1,9 +1,9 @@
 {
   "user": "callmelovepreet",
-  "fetched_at": "2026-12-31T14:24:33+00:00",
-  "total": 378,
-  "active_days": 101,
-  "current_streak": 16,
+  "fetched_at": "2027-01-01T14:53:01+00:00",
+  "total": 379,
+  "active_days": 102,
+  "current_streak": 17,
   "longest_streak": 56,
   "best_day": {
     "date": "2026-10-22",
@@ -22,7 +22,8 @@
     "2026-09": 4,
     "2026-10": 256,
     "2026-11": 32,
-    "2026-12": 35
+    "2026-12": 36,
+    "2027-01": 0
   },
   "days": [
     {
@@ -1867,6 +1868,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
